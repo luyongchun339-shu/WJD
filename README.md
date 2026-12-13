@@ -80,7 +80,7 @@ for every vector $z$, each $M_j$ is positive semidefinite. The program does the 
 
 1. It reads `factors.txt` and computes each $B_jB_j^{\mathsf T}$ exactly.
 2. It checks that the $3^{15}=14348907$ graphs $H$ on six labeled vertices form 4300 classes under permutations of the vertices and of the colors.
-3. For one graph $H$ in each class, it computes the integer $30240D^2\,\Psi(H)$ exactly with signed 128-bit integers and checks that it is negative.
+3. For one graph $H$ in each class, it computes the integer $30240D^2\Psi(H)$ exactly with signed 128-bit integers and checks that it is negative.
 4. It checks that the maximum of these integers is $-22538213787151536$, attained at the graph with code 28539. Codes are defined in Appendix A.
 
 The script `check_constants.py` checks that $22538213787151536=30240D^2\gamma$, where
