@@ -1,0 +1,3 @@
+PASS: all 14348907 labelled 3-colour K6 graphs in 4300 orbits.
+Exact maximum lhs = -22538213787151536/30240000000000000000000 at base-3 graph code 28539.
+Hence the certificate inequality holds for every 3-colour K6 graph.
